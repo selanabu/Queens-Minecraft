@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Minecraft</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+
+  <section id="landing" class="page active">
+    <article class="card">
+      <h1>Queens Minecraft</h1>
+
+      <p>
+        Pick tool and click tiles to collect them, then place them back from your inventory
+      </p>
+
+      <ul class="rules">
+        <li>Axe removes: <b>Wood & Leaves</b></li>
+        <li>Pickaxe removes: <b>Rock</b></li>
+        <li>Shovel removes: <b>Dirt & Grass</b></li>
+      </ul>
+
+      <button id="startBtn" class="primary">Start Game</button>
+    </article>
+  </section>
+
+  <section id="game" class="page">
+    <header class="topbar">
+      <h2>Queens Minecraft</h2>
+      <nav class="actions">
+        <button id="resetBtn">Reset</button>
+        <button id="backBtn">Back</button>
+      </nav>
+    </header>
+
+    <main class="layout">
+      <aside class="sidebar">
+        <h3>Tools</h3>
+
+        <section class="toolbar">
+          <button class="toolbtn" data-tool="axe">
+            <img src="./tools/axe.jpg" alt="Axe">
+            <article class="toolmeta">
+              <h4 class="toolname">Axe</h4>
+              <p class="tooldesc">Wood / Leaves</p>
+            </article>
+          </button>
+
+          <button class="toolbtn" data-tool="pickaxe">
+            <img src="./tools/pickaxe.jpg" alt="Pickaxe">
+            <article class="toolmeta">
+              <h4 class="toolname">Pickaxe</h4>
+              <p class="tooldesc">Rock</p>
+            </article>
+          </button>
+
+          <button class="toolbtn" data-tool="shovel">
+            <img src="./tools/shovel.jpg" alt="Shovel">
+            <article class="toolmeta">
+              <h4 class="toolname">Shovel</h4>
+              <p class="tooldesc">Dirt / Grass</p>
+            </article>
+          </button>
+        </section>
+
+        
+
+        <h3>Inventory</h3>
+        <section id="inventory" class="invgrid"></section>
+      </aside>
+
+      <section class="worldwrap">
+        <h3>World</h3>
+        <section id="world" class="world" aria-label="minecraft world"></section>
+      </section>
+    </main>
+  </section>
+
+  <script src="./game.js"></script>
+</body>
+</html>
